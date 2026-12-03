@@ -1,0 +1,111 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rumo ao Quartel | Materiais para Escolas Militares</title>
+  <meta name="description" content="Ebooks e materiais digitais para candidatos a escolas militares: ESA, EEAR, EPCAR, AFA, Escola Naval, EFOMM e outras.">
+
+  <!-- Ícone da aba -->
+  <link rel="icon" type="image/png" href="img/favicon.png">
+
+  <!-- Cor da barra do navegador no celular -->
+  <meta name="theme-color" content="#101113">
+
+  <!-- Prévia ao compartilhar (WhatsApp, Instagram, Telegram...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Rumo ao Quartel">
+  <meta property="og:title" content="Rumo ao Quartel | Materiais para Escolas Militares">
+  <meta property="og:description" content="Ebooks de questões para candidatos a escolas militares. Folheie antes de comprar.">
+  <meta property="og:image" content="https://SEU-USUARIO.github.io/rumo-ao-quartel/img/og.png">
+  <meta property="og:url" content="https://SEU-USUARIO.github.io/rumo-ao-quartel/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. CABEÇALHO -->
+  <header class="cabecalho">
+    <a href="#topo" class="cabecalho__marca">
+    <img src="img/rumo-ao-quartel.png" alt="Rumo ao Quartel" class="cabecalho__logo">
+    </a>
+    <a href="#catalogo" class="cabecalho__atalho">Ver materiais</a>
+  </header>
+
+  <main id="topo">
+
+    <!-- 2. HERO (apresentação) -->
+    <section class="hero">
+      <h1>Questões para a sua escola militar</h1>
+      <p>Encontre o material específico da prova que você vai fazer e folheie antes de comprar.</p>
+      <a href="#catalogo" class="botao botao--principal">Ver materiais</a>
+    </section>
+
+    <!-- 3 e 4. FILTRO + CATÁLOGO -->
+    <section class="catalogo" id="catalogo">
+      <h2>Materiais disponíveis</h2>
+
+      <nav class="filtros" aria-label="Filtrar por escola militar">
+        <button class="filtro filtro--ativo" data-escola="todos">Todos</button>
+        <button class="filtro" data-escola="ESA">ESA</button>
+        <button class="filtro" data-escola="EEAR">EEAR</button>
+        <button class="filtro" data-escola="EPCAR">EPCAR</button>
+        <button class="filtro" data-escola="AFA">AFA</button>
+        <button class="filtro" data-escola="Escola Naval">Escola Naval</button>
+        <button class="filtro" data-escola="EFOMM">EFOMM</button>
+        <button class="filtro" data-escola="Outras">Outras</button>
+      </nav>
+
+      <!-- O JavaScript vai criar os cards aqui dentro (Etapa 3) -->
+      <div class="catalogo__lista" id="lista-produtos"></div>
+      <noscript><p>Ative o JavaScript para ver os materiais.</p></noscript>
+    </section>
+
+    <!-- 5. COMO FUNCIONA -->
+    <section class="como-funciona">
+      <h2>Como funciona</h2>
+      <ol>
+        <li>Escolha o material da sua escola.</li>
+        <li>Finalize a compra com segurança na Cakto.</li>
+        <li>Receba o acesso por e-mail.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- 6. RODAPÉ -->
+  <footer class="rodape">
+  <p class="rodape__marca">Rumo ao Quartel</p>
+
+  <p>
+    Dúvidas? Fale com o suporte:
+    <a href="https://wa.me/5591982149681?text=Olá,Preciso de ajuda com o produto" target="_blank" rel="noopener">WhatsApp</a>
+  </p>
+
+  <p>
+    <a href="https://www.instagram.com/rumoaoquartel/" target="_blank" rel="noopener">@rumoaoquartel</a>
+  </p>
+
+  <p class="rodape__aviso">
+    Material independente, sem vínculo com as instituições militares citadas.
+  </p>
+</footer>
+
+    <!-- MODAL DE DETALHES (o JS preenche o conteúdo) -->
+  <dialog class="modal" id="modal-detalhes" aria-labelledby="modal-titulo">
+    <div class="modal__corpo">
+      <button type="button" class="modal__fechar" data-fechar aria-label="Fechar">&times;</button>
+      <div id="modal-conteudo"></div>
+    </div>
+  </dialog>
+
+  <script src="js/produtos.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
